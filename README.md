@@ -24,6 +24,96 @@ I like experimenting with the rules behind a game. In *Skybound Lava*, a faster 
 
 ![Git, GitHub, Visual Studio, Linux, Docker](https://skillicons.dev/icons?i=git,github,visualstudio,linux,docker&theme=dark)
 
+## 🤖 Lava Run
+
+Program the robot to reach the flag in three levels. Each arrow moves it one square. Open a route to run it. If you hit lava, close the route and try another.
+
+🤖 Start · 🟦 Safe · 🟥 Lava · 🏁 Finish
+
+**Level 1 of 3 · First steps**
+
+🟦🟦🏁<br>
+🟦🟥🟦<br>
+🤖🟥🟦
+
+<details>
+<summary>Route A &nbsp; <code>→ → ↑ ↑</code></summary>
+
+🔥 You hit lava on move 1. Try another route.
+
+</details>
+
+<details>
+<summary>Route B &nbsp; <code>↑ ↑ → →</code></summary>
+
+✅ **Level cleared!**
+
+**Level 2 of 3 · The bend**
+
+🟦🟥🟦🏁<br>
+🟦🟦🟦🟥<br>
+🟥🟦🟥🟦<br>
+🤖🟦🟦🟥
+
+<details>
+<summary>Route A &nbsp; <code>→ ↑ ↑ → ↑ →</code></summary>
+
+✅ **Level cleared!**
+
+**Level 3 of 3 · Volcano summit**
+
+🟦🟥🟦🟦🏁<br>
+🟦🟦🟦🟥🟦<br>
+🟥🟥🟦🟦🟥<br>
+🟦🟦🟦🟥🟦<br>
+🤖🟥🟦🟦🟦
+
+<details>
+<summary>Route A &nbsp; <code>↑ → → → ↑ ↑ ↑ →</code></summary>
+
+🔥 You hit lava on move 4. Try another route.
+
+</details>
+
+<details>
+<summary>Route B &nbsp; <code>↑ → → ↑ ↑ → ↑ →</code></summary>
+
+🔥 You hit lava on move 6. Try another route.
+
+</details>
+
+<details>
+<summary>Route C &nbsp; <code>↑ → → ↑ ↑ ↑ → →</code></summary>
+
+🏆 **You made it!** Your robot plants the flag on the summit. Close the routes to play again.
+
+</details>
+
+</details>
+
+<details>
+<summary>Route B &nbsp; <code>→ → ↑ ↑ ↑ →</code></summary>
+
+🔥 You hit lava on move 3. Try another route.
+
+</details>
+
+<details>
+<summary>Route C &nbsp; <code>→ ↑ ↑ → → ↑</code></summary>
+
+🔥 You hit lava on move 5. Try another route.
+
+</details>
+
+</details>
+
+<details>
+<summary>Route C &nbsp; <code>↑ → ↑ →</code></summary>
+
+🔥 You hit lava on move 2. Try another route.
+
+</details>
+
 ## 🚀 Selected projects
 
 ### [Skybound Lava](https://github.com/raupC/SkyBoundLava) · Unity, C#
