@@ -6,7 +6,25 @@ I like experimenting with the rules behind a game. In *Skybound Lava*, a faster 
 
 [Portfolio](https://raulpinedadev.com/) · [LinkedIn](https://www.linkedin.com/in/raulpincaba/) · [Email](mailto:softulike@gmail.com)
 
-## Selected projects
+## 🛠️ Skills and tools
+
+**Game development**
+
+![Unity, Unreal Engine, C#, C++, C](https://skillicons.dev/icons?i=unity,unreal,cs,cpp,c&theme=dark)
+
+**Apps and data**
+
+![Java, Flutter, Dart, Android Studio, Python, MySQL](https://skillicons.dev/icons?i=java,flutter,dart,androidstudio,python,mysql&theme=dark)
+
+**Web development**
+
+![HTML5, CSS3, JavaScript, Node.js](https://skillicons.dev/icons?i=html,css,js,nodejs&theme=dark)
+
+**Development tools**
+
+![Git, GitHub, Visual Studio, Linux, Docker](https://skillicons.dev/icons?i=git,github,visualstudio,linux,docker&theme=dark)
+
+## 🚀 Selected projects
 
 ### [Skybound Lava](https://github.com/raupC/SkyBoundLava) · Unity, C#
 
@@ -20,15 +38,9 @@ I used Java threads to simulate voters casting ballots in parallel. SQL queries 
 
 A mobile app for choosing a meal. I paired photos with short labels so you can browse dishes on a small screen and tap one for details.
 
-## More games and simulations
+## 🎮 More games and simulations
 
 - [Do We Know Each Other?](https://github.com/raupC/DO_WE_KNOW_EACH_OTHER) · A Unity quiz where friends guess each other’s answers and compare notes.
 - [F1 Simulator](https://github.com/raupC/F1Simulator) · A Java racing simulation with configurable cars and circuits.
-
-## Tools and interests
-
-- **Game development** — Unity, Unreal Engine, C#, C++, level design, physics, and UI
-- **Web and mobile** — JavaScript, HTML, CSS, Node.js, Flutter, and Android Studio
-- **Development tools** — Git, GitHub, Visual Studio, Linux, and Docker
 
 I’m also exploring mathematics and AI and building my Python skills.
