@@ -1,86 +1,34 @@
-# 👋 Hi, I'm Raul Pineda
+# Hi, I’m Raúl Pineda 👋
 
-I’m a **Unity, C# developer, Java** specially developing across-platform aplications 
-I’m currently studying **software engineer** in Finland and improving my skills in **game development, programming, mathematics and AI**.
+I’m a software engineering student in Helsinki, Finland. I build games with **Unity and C#**, write simulations in **Java**, and use **Flutter** for cross-platform apps.
 
----
+I like experimenting with the rules behind a game. In *Skybound Lava*, a faster island changes when you need to jump. In *F1 Simulator*, you can swap cars and circuits to see how the race plays out.
 
-## 💻 Skills
-![C](https://img.shields.io/badge/-C-blue?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B)
+[Portfolio](https://raulpinedadev.com/) · [LinkedIn](https://www.linkedin.com/in/raulpincaba/) · [Email](mailto:softulike@gmail.com)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Unity](https://img.shields.io/badge/-Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/-Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Flutter](https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&labelColor=black)
-![Android](https://img.shields.io/badge/ANDROID%20STUDIO-3DDC84?style=for-the-badge&logo=android%20studio&labelColor=blue)
-![Nodejs](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&labelColor=white)
-![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=LINUX&logoColor=black&labelColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&labelColor=white)
+## Selected projects
 
-## 💻 Strong Skills
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![MySql](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&labelColor=white)
-- **Unity Engine**: 2D/3D games, prefabs, scenes, physics, UI
-- **Programming**: C#, Python basics, algorithms, OOP
-- **Version Control**: Git, GitHub
-- **Game Design**: Level design, mechanics, UI/UX
-- **Other Tools**: Visual Studio, Bitwig, Android Studio
+### [Skybound Lava](https://github.com/raupC/SkyBoundLava) · Unity, C#
 
+A 3D side-scrolling platformer with randomly generated islands. Time your double jump to reach the next island before it slips away. [Watch the gameplay demo](https://www.youtube.com/watch?v=XjkqMsjKj-8)
 
----
+### [Election Simulator](https://github.com/raupC/ElectionSimulator) · Java, JavaFX, MySQL
 
-## 🎮 Projects
-### ElectionSimulator
-**Language:** Java + Sql
-**Description:** A Java project simulating elections with different candidates and voting mechanisms.  
-[GitHub Link](https://github.com/raulpC/ElectionSimulator)
+I used Java threads to simulate voters casting ballots in parallel. SQL queries tally the votes by party, and a JavaFX dashboard charts the results.
 
----
+### [Food App](https://github.com/raupC/foodapp) · Flutter, Dart
 
-### foodapp
-**Language:** Dart
-**Framework:** Flutter
-**Description:** A mobile app developed in Dart for managing recipes, shopping lists, and food preferences.  
-[GitHub Link](https://github.com/raulPc/foodapp)
+A mobile app for choosing a meal. I paired photos with short labels so you can browse dishes on a small screen and tap one for details.
 
----
+## More games and simulations
 
-### DO_WE_KNOW_EACH_OTHER
-**Language:** c# 
-**Framework** Unity
-**Description:** A Dart project that tests how well friends know each other with quizzes and interactive features.  
-[GitHub Link](https://github.com/raulpC/DO_WE_KNOW_EACH_OTHER)
+- [Do We Know Each Other?](https://github.com/raupC/DO_WE_KNOW_EACH_OTHER) · A Unity quiz where friends guess each other’s answers and compare notes.
+- [F1 Simulator](https://github.com/raupC/F1Simulator) · A Java racing simulation with configurable cars and circuits.
 
----
+## Tools and interests
 
-### F1Simulator
-**Language:** Java  
-**Description:** A Java racing simulation game with configurable cars, tracks, and race logic.  
-[GitHub Link](https://github.com/raulpC/F1Simulator)
+- **Game development** — Unity, Unreal Engine, C#, C++, level design, physics, and UI
+- **Web and mobile** — JavaScript, HTML, CSS, Node.js, Flutter, and Android Studio
+- **Development tools** — Git, GitHub, Visual Studio, Linux, and Docker
 
----
-
-### SkyBoundLava
-**Language:** C#
-**Framework:** Unity
-**Description:** A 3D side-scrolling platformer developed in Unity. You control a playful character who jumps across floating islands to avoid falling.  
-[GitHub Link](https://github.com/raulpC/SkyBoundLava)
-
-
-## 📊 GitHub Stats
-
-![Raul's GitHub stats](https://github-readme-stats.vercel.app/api?username=raulpC&show_icons=true&theme=tokyonight)
-
----
-
-## ✉️ Contact
-
-- GitHub: [raulpC](https://github.com/raupC) 
-- LinkedIn: [raulpC](https://[github.com/raupC](https://www.linkedin.com/in/ra%C3%BAl-pineda-caballero-a746b0340/))
-- Email: [softulike@gmail.com]([url](https://www.linkedin.com/inra%C3%BAl-pineda-caballero-a746b0340/))
-
+I’m also exploring mathematics and AI and building my Python skills.
