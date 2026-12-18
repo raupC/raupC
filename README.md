@@ -10,19 +10,51 @@ I like experimenting with the rules behind a game. In *Skybound Lava*, a faster 
 
 **Game development**
 
-![Unity, Unreal Engine, C#, C++, C](https://skillicons.dev/icons?i=unity,unreal,cs,cpp,c&theme=dark)
+<table>
+  <tr>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=unity&amp;theme=dark" width="48" height="48" alt=""><br>Unity</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=unreal&amp;theme=dark" width="48" height="48" alt=""><br>Unreal Engine</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" width="48" height="48" alt=""><br>C#</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="48" height="48" alt=""><br>C++</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="48" height="48" alt=""><br>C</td>
+  </tr>
+</table>
 
 **Apps and data**
 
-![Java, Flutter, Dart, Android Studio, Python, MySQL](https://skillicons.dev/icons?i=java,flutter,dart,androidstudio,python,mysql&theme=dark)
+<table>
+  <tr>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="48" height="48" alt=""><br>Java</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="48" height="48" alt=""><br>Flutter</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" width="48" height="48" alt=""><br>Dart</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark" width="48" height="48" alt=""><br>Android Studio</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="48" height="48" alt=""><br>Python</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="48" height="48" alt=""><br>MySQL</td>
+  </tr>
+</table>
 
 **Web development**
 
-![HTML5, CSS3, JavaScript, Node.js](https://skillicons.dev/icons?i=html,css,js,nodejs&theme=dark)
+<table>
+  <tr>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="48" height="48" alt=""><br>HTML5</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="48" height="48" alt=""><br>CSS3</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt=""><br>JavaScript</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="48" height="48" alt=""><br>Node.js</td>
+  </tr>
+</table>
 
 **Development tools**
 
-![Git, GitHub, Visual Studio, Linux, Docker](https://skillicons.dev/icons?i=git,github,visualstudio,linux,docker&theme=dark)
+<table>
+  <tr>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt=""><br>Git</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt=""><br>GitHub</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" width="48" height="48" alt=""><br>Visual Studio</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="48" height="48" alt=""><br>Linux</td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="48" height="48" alt=""><br>Docker</td>
+  </tr>
+</table>
 
 ## 🚀 Selected projects
 
